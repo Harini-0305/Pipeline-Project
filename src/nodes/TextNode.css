@@ -1,0 +1,37 @@
+/* TextNode Specific Styles */
+
+.text-node__content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.text-node__textarea {
+  background: rgba(255, 255, 255, 0.15) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  border-radius: 6px !important;
+  padding: 8px !important;
+  color: #fff !important;
+  font-family: 'Monaco', 'Courier New', monospace !important;
+  font-size: 12px !important;
+  resize: none !important;
+  outline: none !important;
+  transition: all 0.2s ease !important;
+}
+
+.text-node__textarea:focus {
+  border-color: rgba(255, 255, 255, 0.6) !important;
+  background: rgba(255, 255, 255, 0.2) !important;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.2) !important;
+}
+
+.text-node__textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.text-node__variables {
+  font-size: 10px;
+  opacity: 0.8;
+  padding-top: 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
